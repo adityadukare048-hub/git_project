@@ -33,3 +33,11 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Linux Operations generated files
+ops/data/
+ops/backups/
+ops/restored/
+ops/logs/
+*.db-wal
+*.db-shm
